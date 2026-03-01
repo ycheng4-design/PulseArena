@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pulse-dark text-white font-body;
+    min-height: 100vh;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-pulse-card border border-pulse-border rounded-xl p-4;
+  }
+  .btn-primary {
+    @apply bg-pulse-purple hover:bg-purple-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors;
+  }
+  .btn-secondary {
+    @apply bg-pulse-card hover:bg-pulse-border text-white font-medium px-4 py-2 rounded-lg border border-pulse-border transition-colors;
+  }
+  .status-badge {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full;
+  }
+}
